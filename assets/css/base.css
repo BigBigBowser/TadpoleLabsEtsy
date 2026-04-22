@@ -247,3 +247,18 @@ button {
 .tl-img-ph--tone-3 { background: #CFC3AC; color: #4A423A; }
 .tl-img-ph--tone-moss { background: #E8EEEA; color: var(--tl-accent); }
 .tl-img-ph--tone-terracotta { background: #F7E7DD; color: #8A4E36; }
+
+/* Real imagery inside aspect-ratio containers */
+.tl-hero__image img,
+.tl-pdp__main img,
+.tl-pdp__thumbs img,
+.tl-tile__image img,
+.tl-wall__item img,
+.tl-cart-line__image img,
+.tl-download-list img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 0;
+}
