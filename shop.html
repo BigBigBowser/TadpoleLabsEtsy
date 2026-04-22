@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FBF8F3">
+  <title>Shop — Tadpolelabs</title>
+  <meta name="description" content="All Tadpolelabs printable wall art. Filter by theme, room, age, colour and format.">
+  <link rel="canonical" href="https://tadpolelabs.co.uk/shop/">
+
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+</head>
+<body>
+  <a class="tl-skip" href="#main">Skip to content</a>
+
+  <!-- Announcement bar -->
+  <div class="tl-announce" data-announce role="region" aria-label="Announcement">
+    <span>New — the April collection is live. <a href="/shop.html">Shop it here</a>.</span>
+    <button class="tl-announce__dismiss" data-announce-dismiss aria-label="Dismiss announcement">
+      <svg class="tl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+
+  <!-- Header -->
+  <header class="tl-header" data-header>
+    <div class="tl-container">
+      <div class="tl-nav">
+        <a class="tl-wordmark" href="/" aria-label="Tadpolelabs — home"><span>Tadpolelabs</span><span class="tl-wordmark__dot" aria-hidden="true"></span></a>
+        <nav aria-label="Primary">
+          <ul class="tl-nav__primary">
+            <li><a href="/shop.html">Shop</a></li>
+            <li><a href="/collections.html">Collections</a></li>
+            <li><a href="/about.html">About</a></li>
+            <li><a href="/contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="tl-nav__utility">
+          <a href="/account.html" aria-label="Your account">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </a>
+          <button type="button" data-drawer-open="cart" aria-label="Open cart">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+            <span class="tl-cart-count" data-cart-count hidden>0</span>
+          </button>
+          <button class="tl-nav__hamburger" type="button" data-drawer-open="nav" aria-controls="mobile-nav" aria-expanded="false" aria-label="Open menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <aside id="mobile-nav" class="tl-drawer" data-drawer="nav" aria-label="Mobile menu" aria-hidden="true">
+    <div class="tl-drawer__header">
+      <span class="tl-wordmark" aria-hidden="true"><span>Tadpolelabs</span><span class="tl-wordmark__dot"></span></span>
+      <button class="tl-drawer__close" data-drawer-close aria-label="Close menu">
+        <svg class="tl-icon tl-icon--24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <ul class="tl-drawer__nav">
+      <li><a href="/shop.html">Shop</a></li>
+      <li><a href="/collections.html">Collections</a></li>
+      <li><a href="/about.html">About</a></li>
+      <li><a href="/contact.html">Contact</a></li>
+      <li><a href="/where-to-buy.html">Where to buy</a></li>
+      <li><a href="/account.html">Account</a></li>
+    </ul>
+  </aside>
+
+  <main id="main">
+    <div class="tl-container" style="padding-top: var(--tl-space-5);">
+      <nav aria-label="Breadcrumb">
+        <ol class="tl-breadcrumb">
+          <li><a href="/">Home</a></li>
+          <li aria-current="page">Shop</li>
+        </ol>
+      </nav>
+
+      <div class="tl-shop__title-row">
+        <div>
+          <h1 style="font-size: var(--tl-t-h2); margin-bottom: var(--tl-space-1);">Shop</h1>
+          <p class="tl-shop__count">Showing <strong>24</strong> prints</p>
+        </div>
+        <div style="display:flex; gap: var(--tl-space-3); align-items:center; flex-wrap: wrap;">
+          <button class="tl-btn tl-btn--secondary tl-btn--sm tl-filter-trigger" type="button" data-sheet-open="filters">
+            <svg class="tl-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 6h18M6 12h12M10 18h4"/></svg>
+            Filter
+          </button>
+          <label class="tl-field" style="flex-direction: row; align-items: center; gap: 8px;">
+            <span style="font-size: var(--tl-t-ui); color: var(--tl-ink-muted);">Sort</span>
+            <select class="tl-select" data-shop-sort style="width: auto; min-width: 180px;">
+              <option>Newest first</option>
+              <option>Bestselling</option>
+              <option>Price: low to high</option>
+              <option>Price: high to low</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <!-- Active chips (example) -->
+      <div style="display:flex; gap: 8px; flex-wrap: wrap; margin-bottom: var(--tl-space-4);">
+        <button class="tl-chip">Woodland <span class="tl-chip__remove" aria-label="Remove Woodland filter">✕</span></button>
+        <button class="tl-chip">Neutral <span class="tl-chip__remove" aria-label="Remove Neutral filter">✕</span></button>
+        <a href="/shop.html" style="align-self:center; font-size: var(--tl-t-ui); color: var(--tl-ink-muted);">Clear all</a>
+      </div>
+
+      <div class="tl-shop">
+        <!-- Sidebar filters (desktop) -->
+        <aside class="tl-filters" aria-label="Filters">
+          <details class="tl-filters__group" open>
+            <summary>Theme</summary>
+            <div class="tl-filters__options">
+              <label class="tl-check"><input type="checkbox" checked><span>Woodland</span></label>
+              <label class="tl-check"><input type="checkbox"><span>Safari</span></label>
+              <label class="tl-check"><input type="checkbox"><span>Botanical</span></label>
+              <label class="tl-check"><input type="checkbox"><span>Dressed animals</span></label>
+              <label class="tl-check"><input type="checkbox"><span>Rainbow</span></label>
+              <label class="tl-check"><input type="checkbox"><span>Personalised</span></label>
+            </div>
+          </details>
+          <details class="tl-filters__group" open>
+            <summary>Room</summary>
+            <div class="tl-filters__options">
+              <label class="tl-check"><input type="checkbox"><span>Nursery</span></label>
+              <label class="tl-check"><input type="checkbox"><span>Kids' room</span></label>
+              <label class="tl-check"><input type="checkbox"><span>Playroom</span></label>
+              <label class="tl-check"><input type="checkbox"><span>Living room</span></label>
+            </div>
+          </details>
+          <details class="tl-filters__group">
+            <summary>Age</summary>
+            <div class="tl-filters__options">
+              <label class="tl-check"><input type="checkbox"><span>0–1</span></label>
+              <label class="tl-check"><input type="checkbox"><span>1–3</span></label>
+              <label class="tl-check"><input type="checkbox"><span>3–5</span></label>
+              <label class="tl-check"><input type="checkbox"><span>5+</span></label>
+            </div>
+          </details>
+          <details class="tl-filters__group">
+            <summary>Colour</summary>
+            <div class="tl-filters__options">
+              <label class="tl-check"><input type="checkbox" checked><span>Neutral</span></label>
+              <label class="tl-check"><input type="checkbox"><span>Blue</span></label>
+              <label class="tl-check"><input type="checkbox"><span>Pink</span></label>
+              <label class="tl-check"><input type="checkbox"><span>Green</span></label>
+              <label class="tl-check"><input type="checkbox"><span>Multi</span></label>
+            </div>
+          </details>
+          <details class="tl-filters__group">
+            <summary>Format</summary>
+            <div class="tl-filters__options">
+              <label class="tl-check"><input type="checkbox"><span>Single print</span></label>
+              <label class="tl-check"><input type="checkbox"><span>Set of 2</span></label>
+              <label class="tl-check"><input type="checkbox"><span>Set of 3</span></label>
+              <label class="tl-check"><input type="checkbox"><span>Set of 4+</span></label>
+            </div>
+          </details>
+          <details class="tl-filters__group">
+            <summary>Personalised</summary>
+            <div class="tl-filters__options">
+              <label class="tl-check"><input type="checkbox"><span>Yes</span></label>
+              <label class="tl-check"><input type="checkbox"><span>No</span></label>
+            </div>
+          </details>
+        </aside>
+
+        <!-- Grid -->
+        <section aria-label="Products">
+          <div class="tl-grid">
+            <!-- 12 product cards -->
+            <a class="tl-card" href="/product.html"><div class="tl-card__image"><span class="tl-tag tl-tag--bestseller tl-card__tag">Bestseller</span><div class="tl-img-ph tl-img-ph--4x5 tl-img-ph--tone-2" data-label="Standing Bear"></div></div><div class="tl-card__body"><h3 class="tl-card__title">Standing Bear Print</h3><p class="tl-card__meta">From £8.99 · A3, A4, A5</p><p class="tl-card__price"><span class="tl-price">£8.99</span></p></div></a>
+            <a class="tl-card" href="/product.html"><div class="tl-card__image"><span class="tl-tag tl-tag--new tl-card__tag">New</span><div class="tl-img-ph tl-img-ph--4x5 tl-img-ph--tone-moss" data-label="Rainbow Baby"></div></div><div class="tl-card__body"><h3 class="tl-card__title">Personalised Rainbow Baby</h3><p class="tl-card__meta">From £12.99 · 4 sizes · Personalised</p><p class="tl-card__price"><span class="tl-price">£12.99</span></p></div></a>
+            <a class="tl-card" href="/product.html"><div class="tl-card__image"><div class="tl-img-ph tl-img-ph--4x5 tl-img-ph--tone-1" data-label="Safari Trio"></div></div><div class="tl-card__body"><h3 class="tl-card__title">Safari Baby Animals · Set of 3</h3><p class="tl-card__meta">From £14.99 · Set of 3</p><p class="tl-card__price"><span class="tl-price">£14.99</span> <span class="tl-price__previous">£18.99</span></p></div></a>
+            <a class="tl-card" href="/product.html"><div class="tl-card__image"><div class="tl-img-ph tl-img-ph--4x5 tl-img-ph--tone-3" data-label="Nordic Fox"></div></div><div class="tl-card__body"><h3 class="tl-card__title">Nordic Fox Print</h3><p class="tl-card__meta">From £8.99 · A3, A4, A5</p><p class="tl-card__price"><span class="tl-price">£8.99</span></p></div></a>
+            <a class="tl-card" href="/product.html"><div class="tl-card__image"><span class="tl-tag tl-tag--personalised tl-card__tag">Personalised</span><div class="tl-img-ph tl-img-ph--4x5 tl-img-ph--tone-terracotta" data-label="Name print"></div></div><div class="tl-card__body"><h3 class="tl-card__title">Name Print — Serif</h3><p class="tl-card__meta">From £9.99 · A3, A4, A5 · Personalised</p><p class="tl-card__price"><span class="tl-price">£9.99</span></p></div></a>
+            <a class="tl-card" href="/product.html"><div class="tl-card__image"><div class="tl-img-ph tl-img-ph--4x5 tl-img-ph--tone-2" data-label="Hare"></div></div><div class="tl-card__body"><h3 class="tl-card__title">Woodland Hare</h3><p class="tl-card__meta">From £8.99 · A3, A4, A5</p><p class="tl-card__price"><span class="tl-price">£8.99</span></p></div></a>
+            <a class="tl-card" href="/product.html"><div class="tl-card__image"><div class="tl-img-ph tl-img-ph--4x5 tl-img-ph--tone-moss" data-label="Botanical Leaf"></div></div><div class="tl-card__body"><h3 class="tl-card__title">Botanical Leaf Study</h3><p class="tl-card__meta">From £8.99 · Set of 2</p><p class="tl-card__price"><span class="tl-price">£8.99</span></p></div></a>
+            <a class="tl-card" href="/product.html"><div class="tl-card__image"><div class="tl-img-ph tl-img-ph--4x5 tl-img-ph--tone-1" data-label="Lion"></div></div><div class="tl-card__body"><h3 class="tl-card__title">Little Lion</h3><p class="tl-card__meta">From £8.99 · A3, A4, A5</p><p class="tl-card__price"><span class="tl-price">£8.99</span></p></div></a>
+            <a class="tl-card" href="/product.html"><div class="tl-card__image"><span class="tl-tag tl-tag--sale tl-card__tag">Sale</span><div class="tl-img-ph tl-img-ph--4x5 tl-img-ph--tone-3" data-label="Alphabet"></div></div><div class="tl-card__body"><h3 class="tl-card__title">Animal Alphabet Set</h3><p class="tl-card__meta">From £19.99 · Set of 26</p><p class="tl-card__price"><span class="tl-price">£14.99</span> <span class="tl-price__previous">£19.99</span></p></div></a>
+            <a class="tl-card" href="/product.html"><div class="tl-card__image"><div class="tl-img-ph tl-img-ph--4x5 tl-img-ph--tone-2" data-label="Cloud"></div></div><div class="tl-card__body"><h3 class="tl-card__title">Hello Little One — Cloud</h3><p class="tl-card__meta">From £8.99 · A3, A4, A5</p><p class="tl-card__price"><span class="tl-price">£8.99</span></p></div></a>
+            <a class="tl-card" href="/product.html"><div class="tl-card__image"><div class="tl-img-ph tl-img-ph--4x5 tl-img-ph--tone-terracotta" data-label="Sun"></div></div><div class="tl-card__body"><h3 class="tl-card__title">Sun &amp; Cloud Pair</h3><p class="tl-card__meta">From £11.99 · Set of 2</p><p class="tl-card__price"><span class="tl-price">£11.99</span></p></div></a>
+            <a class="tl-card" href="/product.html"><div class="tl-card__image"><div class="tl-img-ph tl-img-ph--4x5 tl-img-ph--tone-1" data-label="Deer"></div></div><div class="tl-card__body"><h3 class="tl-card__title">Quiet Deer</h3><p class="tl-card__meta">From £8.99 · A3, A4, A5</p><p class="tl-card__price"><span class="tl-price">£8.99</span></p></div></a>
+          </div>
+
+          <nav class="tl-pagination" aria-label="Pagination">
+            <a href="#" aria-label="Previous page">← Previous</a>
+            <span aria-current="page">1</span>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <span class="tl-pagination__ellipsis">…</span>
+            <a href="#">6</a>
+            <a href="#" aria-label="Next page">Next →</a>
+          </nav>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Mobile filter bottom sheet -->
+  <aside class="tl-sheet" data-sheet="filters" aria-label="Filters" aria-hidden="true">
+    <span class="tl-sheet__handle" aria-hidden="true"></span>
+    <div class="tl-sheet__header">
+      <h2 style="font-family: var(--tl-font-display); font-size: var(--tl-t-h4); font-weight: 400; margin:0;">Filter</h2>
+      <button class="tl-drawer__close" data-sheet-close aria-label="Close filter">
+        <svg class="tl-icon tl-icon--24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="tl-sheet__body">
+      <details class="tl-filters__group" open>
+        <summary>Theme</summary>
+        <div class="tl-filters__options">
+          <label class="tl-check"><input type="checkbox" checked><span>Woodland</span></label>
+          <label class="tl-check"><input type="checkbox"><span>Safari</span></label>
+          <label class="tl-check"><input type="checkbox"><span>Botanical</span></label>
+          <label class="tl-check"><input type="checkbox"><span>Dressed animals</span></label>
+          <label class="tl-check"><input type="checkbox"><span>Rainbow</span></label>
+          <label class="tl-check"><input type="checkbox"><span>Personalised</span></label>
+        </div>
+      </details>
+      <details class="tl-filters__group">
+        <summary>Colour</summary>
+        <div class="tl-filters__options">
+          <label class="tl-check"><input type="checkbox" checked><span>Neutral</span></label>
+          <label class="tl-check"><input type="checkbox"><span>Blue</span></label>
+          <label class="tl-check"><input type="checkbox"><span>Pink</span></label>
+          <label class="tl-check"><input type="checkbox"><span>Green</span></label>
+        </div>
+      </details>
+      <details class="tl-filters__group">
+        <summary>Format</summary>
+        <div class="tl-filters__options">
+          <label class="tl-check"><input type="checkbox"><span>Single print</span></label>
+          <label class="tl-check"><input type="checkbox"><span>Set of 2</span></label>
+          <label class="tl-check"><input type="checkbox"><span>Set of 3</span></label>
+          <label class="tl-check"><input type="checkbox"><span>Set of 4+</span></label>
+        </div>
+      </details>
+    </div>
+    <div class="tl-sheet__footer">
+      <button class="tl-btn tl-btn--ghost" data-sheet-close>Clear</button>
+      <button class="tl-btn tl-btn--primary" style="flex:1;" data-sheet-close>Apply (2)</button>
+    </div>
+  </aside>
+
+  <!-- Cart drawer -->
+  <aside class="tl-cart-drawer" data-drawer="cart" aria-label="Cart" aria-hidden="true">
+    <div class="tl-cart-drawer__header">
+      <h2 class="tl-cart-drawer__title">Your cart</h2>
+      <button class="tl-drawer__close" data-drawer-close aria-label="Close cart">
+        <svg class="tl-icon tl-icon--24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="tl-cart-drawer__body">
+      <div class="tl-empty">
+        <svg class="tl-empty__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+        <h2>Your cart is empty</h2>
+        <p>Start with the latest collection — we think you'll like it.</p>
+        <a class="tl-btn tl-btn--secondary" href="/shop.html">Start browsing</a>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="tl-footer">
+    <div class="tl-container">
+      <div class="tl-footer__grid">
+        <div class="tl-footer__brand">
+          <a class="tl-wordmark" href="/" aria-label="Tadpolelabs — home"><span>Tadpolelabs</span><span class="tl-wordmark__dot"></span></a>
+          <p>Printable wall art from a small UK studio. Instant download, at-home printing, no shipping.</p>
+          <div class="tl-footer__socials">
+            <a href="https://instagram.com/tadpolelabs" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg></a>
+            <a href="https://pinterest.com/tadpolelabs" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12s1-4 4-4 4 3 2 6-4 2-4 2M10 22l2-8"/></svg></a>
+          </div>
+        </div>
+        <div><h3>Shop</h3><ul><li><a href="/shop.html">All prints</a></li><li><a href="/collections.html">Collections</a></li><li><a href="/shop.html?sort=newest">New arrivals</a></li><li><a href="/gallery-wall-planner.html">Gallery-wall planner</a></li></ul></div>
+        <div><h3>Help</h3><ul><li><a href="/contact.html">Contact</a></li><li><a href="/help/faqs.html">FAQ</a></li><li><a href="/how-to-print.html">How to print</a></li><li><a href="/where-to-buy.html">Where to buy</a></li><li><a href="/legal/returns.html">Refunds</a></li></ul></div>
+        <div><h3>Studio</h3><ul><li><a href="/about.html">About</a></li><li><a href="/legal/privacy.html">Privacy</a></li><li><a href="/legal/terms.html">Terms</a></li><li><a href="/legal/cookies.html">Cookies</a></li></ul></div>
+      </div>
+      <div class="tl-footer__bottom">
+        <span>© 2026 Tadpolelabs Studio. Made in the UK.</span>
+        <span>VAT number: GB ••• ••• ••• · Registered in England</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>

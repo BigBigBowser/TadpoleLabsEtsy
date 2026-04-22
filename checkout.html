@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FBF8F3">
+  <title>Checkout — Tadpolelabs</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+</head>
+<body>
+  <a class="tl-skip" href="#main">Skip to content</a>
+
+  <header class="tl-header tl-header--checkout" data-header>
+    <div class="tl-container">
+      <div class="tl-nav">
+        <a class="tl-wordmark" href="/"><span>Tadpolelabs</span><span class="tl-wordmark__dot"></span></a>
+        <span class="tl-checkout__stepcrumb" aria-hidden="true">Cart → <strong>Checkout</strong> → Confirmation</span>
+        <div class="tl-nav__utility"><a href="/cart.html" class="tl-link-arrow">← Back to cart</a></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="tl-container" style="padding-top: var(--tl-space-5);">
+      <h1>Checkout</h1>
+
+      <div class="tl-checkout">
+        <form class="tl-checkout__form" novalidate aria-label="Checkout form">
+          <fieldset>
+            <legend class="tl-eyebrow">Contact</legend>
+            <div class="tl-field">
+              <label for="co-email">Email</label>
+              <input class="tl-input" id="co-email" type="email" required autocomplete="email" placeholder="you@example.com">
+              <p class="tl-muted">We'll send your download link and receipt here.</p>
+            </div>
+            <label class="tl-check"><input type="checkbox" checked> Email me about new collections (no spam).</label>
+          </fieldset>
+
+          <fieldset>
+            <legend class="tl-eyebrow">Billing address</legend>
+            <div class="tl-field"><label for="co-name">Name</label><input class="tl-input" id="co-name" type="text" required autocomplete="name"></div>
+            <div class="tl-field"><label for="co-addr1">Address line 1</label><input class="tl-input" id="co-addr1" type="text" required autocomplete="address-line1"></div>
+            <div class="tl-field"><label for="co-addr2">Address line 2 <span class="tl-muted">(optional)</span></label><input class="tl-input" id="co-addr2" type="text" autocomplete="address-line2"></div>
+            <div class="tl-field-row">
+              <div class="tl-field"><label for="co-city">City</label><input class="tl-input" id="co-city" type="text" required autocomplete="address-level2"></div>
+              <div class="tl-field"><label for="co-postcode">Postcode</label><input class="tl-input" id="co-postcode" type="text" required autocomplete="postal-code"></div>
+            </div>
+            <div class="tl-field">
+              <label for="co-country">Country</label>
+              <select class="tl-select" id="co-country" required autocomplete="country-name">
+                <option>United Kingdom</option>
+                <option>Ireland</option>
+                <option>United States</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend class="tl-eyebrow">Payment</legend>
+            <p class="tl-muted">Payments are processed securely by Stripe. Your card details never touch our servers.</p>
+            <div class="tl-field"><label for="co-card">Card number</label><input class="tl-input" id="co-card" type="text" inputmode="numeric" autocomplete="cc-number" placeholder="•••• •••• •••• ••••" aria-describedby="payment-note"></div>
+            <div class="tl-field-row">
+              <div class="tl-field"><label for="co-exp">Expiry</label><input class="tl-input" id="co-exp" type="text" inputmode="numeric" autocomplete="cc-exp" placeholder="MM / YY"></div>
+              <div class="tl-field"><label for="co-cvc">CVC</label><input class="tl-input" id="co-cvc" type="text" inputmode="numeric" autocomplete="cc-csc" placeholder="123"></div>
+            </div>
+            <p id="payment-note" class="tl-muted">Preview only — no real charge in this build.</p>
+          </fieldset>
+
+          <button type="submit" class="tl-btn tl-btn--primary tl-btn--lg tl-btn--block" onclick="event.preventDefault(); window.location.href='/order-confirmation.html';">Place order · £19.98</button>
+          <p class="tl-muted" style="text-align:center; margin-top: var(--tl-space-2);">By placing this order you agree to our <a href="/legal/terms.html">Terms</a> and confirm you understand digital downloads are <a href="/legal/returns.html">non-refundable</a> once downloaded.</p>
+        </form>
+
+        <aside class="tl-summary" aria-label="Order summary">
+          <h2 class="tl-summary__title">Summary</h2>
+          <ul class="tl-summary__lines">
+            <li><span>Personalised Rainbow Baby (A4)</span><span>£10.99</span></li>
+            <li><span>Standing Bear Print (A3)</span><span>£8.99</span></li>
+          </ul>
+          <dl class="tl-summary__row"><dt>Subtotal</dt><dd>£19.98</dd></dl>
+          <dl class="tl-summary__row"><dt>VAT</dt><dd>Included</dd></dl>
+          <dl class="tl-summary__row tl-summary__row--total"><dt>Total</dt><dd><span class="tl-price tl-price--lg">£19.98</span></dd></dl>
+          <p class="tl-muted" style="margin-top: var(--tl-space-3);">🔒 Secure payment via Stripe</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="tl-footer tl-footer--slim">
+    <div class="tl-container">
+      <div class="tl-footer__bottom">
+        <span>© 2026 Tadpolelabs Studio.</span>
+        <span><a href="/legal/privacy.html">Privacy</a> · <a href="/legal/terms.html">Terms</a> · <a href="/contact.html">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>

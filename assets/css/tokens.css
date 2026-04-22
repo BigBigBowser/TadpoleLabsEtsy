@@ -1,0 +1,119 @@
+/* Tadpolelabs — Design Tokens
+   Source of truth: 02_COLOUR_SYSTEM.md, 03_TYPOGRAPHY.md, 04_LAYOUT_GRID_SPACING.md, 07_INTERACTION_MOTION.md
+*/
+
+:root {
+  /* ── Neutrals ─────────────────────────────────────── */
+  --tl-canvas: #FBF8F3;
+  --tl-surface-raised: #FFFFFF;
+  --tl-surface-sunk: #EFE7DA;
+  --tl-surface-sunk-soft: #F5EFE5;
+  --tl-ink: #2A2420;
+  --tl-ink-muted: #6B6258;
+  --tl-ink-faint: #A89E92;
+  --tl-hairline: #E6DED1;
+  --tl-hairline-strong: #CEC3B2;
+  --tl-border-input: #9D907E;
+  --tl-border-input-hover: #6B6258;
+
+  /* ── Accent (identity) ────────────────────────────── */
+  --tl-accent: #3B5A4A;
+  --tl-accent-hover: #2E4839;
+  --tl-accent-pressed: #263B30;
+  --tl-accent-soft: #E8EEEA;
+  --tl-accent-on: #FBF8F3;
+
+  /* ── Secondary accent ─────────────────────────────── */
+  --tl-accent-2: #D98E6A;
+  --tl-accent-2-soft: #F7E7DD;
+
+  /* ── Semantic ─────────────────────────────────────── */
+  --tl-success: #4A7A5C;
+  --tl-success-soft: #E4EFE8;
+  --tl-error: #B85A4A;
+  --tl-error-soft: #F6E2DD;
+  --tl-warning: #C99159;
+  --tl-warning-soft: #F7ECDC;
+  --tl-info: #4A6B7E;
+  --tl-info-soft: #E1E8EC;
+
+  /* ── Focus ────────────────────────────────────────── */
+  --tl-focus: #3B5A4A;
+  --tl-focus-inverse: #FBF8F3;
+
+  /* ── Typography ───────────────────────────────────── */
+  --tl-font-display: 'Fraunces', ui-serif, Georgia, 'Times New Roman', serif;
+  --tl-font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  --tl-t-micro: 0.75rem;        /* 12px */
+  --tl-t-caption: 0.8125rem;    /* 13px */
+  --tl-t-ui: 0.875rem;          /* 14px */
+  --tl-t-body: 1rem;            /* 16px */
+  --tl-t-lede: 1.125rem;        /* 18px */
+  --tl-t-h4: 1.375rem;          /* 22px */
+  --tl-t-h3: 1.75rem;           /* 28px */
+  --tl-t-h2: clamp(2rem, 3.5vw + 0.875rem, 2.5rem);
+  --tl-t-h1: clamp(2.5rem, 5vw + 1rem, 3.5rem);
+
+  --tl-measure: 62ch;
+  --tl-measure-narrow: 58ch;
+
+  /* ── Spacing (8px base) ──────────────────────────── */
+  --tl-space-0: 0;
+  --tl-space-1: 4px;
+  --tl-space-2: 8px;
+  --tl-space-3: 16px;
+  --tl-space-4: 24px;
+  --tl-space-5: 32px;
+  --tl-space-6: 48px;
+  --tl-space-7: 64px;
+  --tl-space-8: 96px;
+  --tl-space-9: 128px;
+
+  /* ── Radii ────────────────────────────────────────── */
+  --tl-radius-0: 0;
+  --tl-radius-1: 6px;
+  --tl-radius-2: 12px;
+  --tl-radius-round: 9999px;
+
+  /* ── Shadows ──────────────────────────────────────── */
+  --tl-shadow-0: none;
+  --tl-shadow-1: 0 2px 8px rgba(42,36,32,0.04);
+  --tl-shadow-2: 0 8px 24px rgba(42,36,32,0.08);
+  --tl-shadow-3: 0 16px 48px rgba(42,36,32,0.12);
+
+  /* ── Z-index ──────────────────────────────────────── */
+  --tl-z-base: 0;
+  --tl-z-raised: 10;
+  --tl-z-sticky: 50;
+  --tl-z-dropdown: 100;
+  --tl-z-backdrop: 200;
+  --tl-z-modal: 210;
+  --tl-z-drawer: 220;
+  --tl-z-toast: 300;
+  --tl-z-cookie: 400;
+  --tl-z-skip: 500;
+
+  /* ── Motion ───────────────────────────────────────── */
+  --tl-dur-fast: 120ms;
+  --tl-dur-base: 200ms;
+  --tl-dur-slow: 400ms;
+  --tl-dur-page: 600ms;
+
+  --tl-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --tl-ease-in: cubic-bezier(0.64, 0, 0.78, 0);
+  --tl-ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --tl-ease-subtle: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ── Containers ──────────────────────────────────── */
+  --tl-container-narrow: 720px;
+  --tl-container-default: 1280px;
+  --tl-container-wide: 1440px;
+
+  /* ── Breakpoints (for JS reference only — CSS uses MQs) ── */
+  --bp-sm: 390px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1366px;
+  --bp-2xl: 1920px;
+}
